@@ -1,7 +1,8 @@
 clrmamepro (
 	name "Nintendo - Family Computer Disk System"
 	description "Nintendo - Family Computer Disk System"
-	version "2026.05.02"
+	version "2026.11.14"
+	extensions "fds|qd"
 	homepage "http://github.com/robloach/libretro-dats"
 )
 
@@ -16,14 +17,6 @@ game (
 	region "Japan"
 	serial "ADA"
 	rom ( name "Adian no Tsue (Japan).qd" size 131072 crc EF19DE06 md5 F6EA0711A6DDEE3E635E09B3A23D34AE sha1 AE9FEEBA34F90C528BCA47B840E10A8BD1D1C5B2 serial "ADA" )
-)
-game (
-	name "Adian no Tsue (Japan) (Beta)"
-	releaseyear "1986"
-	releasemonth "10"
-	releaseday "29"
-	region "Japan"
-	rom ( name "Adian no Tsue (Japan) (Beta) (1986-10-29).fds" size 131000 crc E342932F md5 93609D9F2A72CC6097679599E4BF425F sha1 C6AB5061E01B9BA3A20AD72310049C75A7DD11C3 )
 )
 game (
 	name "Ai Senshi Nicol (Japan)"
@@ -100,14 +93,6 @@ game (
 	rom ( name "Akumajou Dracula (Japan) (Rev 2) (Wii and Wii U Virtual Console).qd" size 131072 crc 6D9077A8 md5 09CB6EA18AE37272156BB108990B6C66 sha1 D0BCA5E2755C824E8D8A1B5B079256A654F4B10D serial "AKM" )
 )
 game (
-	name "Akuu Senki Raijin (Japan) (Beta)"
-	releaseyear "1987"
-	releasemonth "06"
-	releaseday "10"
-	region "Japan"
-	rom ( name "Akuu Senki Raijin (Japan) (Beta) (1987-06-10).fds" size 131000 crc CE97DDD2 md5 BD7E25FAA070C247015F2DFB09B20760 sha1 59057D1FB26F792B57AAEC61DCA4B12768443345 )
-)
-game (
 	name "Akuu Senki Raijin (Japan) (Disk Writer)"
 	region "Japan"
 	serial "RJN"
@@ -130,12 +115,14 @@ game (
 game (
 	name "All Night Nippon Super Mario Bros. (Japan) (En) (Promo)"
 	region "Japan"
+	language "English"
 	serial "NSM"
 	rom ( name "All Night Nippon Super Mario Bros. (Japan) (En) (Promo).fds" size 65500 crc 43E7FE95 md5 C8719692D0B9D9649492FFB1C2D26AA3 sha1 F30BDD3C556604D7EAA6D0F4864D5566E519B5D4 serial "NSM" )
 )
 game (
 	name "All Night Nippon Super Mario Bros. (Japan) (En) (Promo)"
 	region "Japan"
+	language "English"
 	serial "NSM"
 	rom ( name "All Night Nippon Super Mario Bros. (Japan) (En) (Promo).qd" size 65536 crc CA2DD5C5 md5 535D05395E6772285F2E186524E9CD7E sha1 8B19934F93417FE63F7EEAB79D101294FB1CDB45 serial "NSM" )
 )
@@ -202,12 +189,14 @@ game (
 game (
 	name "Balloon Fight (Japan) (En) (Proto)"
 	region "Japan"
+	language "English"
 	serial "BFD"
 	rom ( name "Balloon Fight (Japan) (En) (Proto).fds" size 65500 crc 2724BA9A md5 2A9D1A67279AFBBCFB7CEAE8C8DFFC9B sha1 AD714F59AE654C3B83EBC578D0AC3647E72F5B0B serial "BFD" )
 )
 game (
 	name "Balloon Fight (Japan) (En) (Proto)"
 	region "Japan"
+	language "English"
 	serial "BFD"
 	rom ( name "Balloon Fight (Japan) (En) (Proto).qd" size 65536 crc DD7551A2 md5 413348AE0CF801D3DF02B76083F7DB11 sha1 82C2D79CC79BC6CEB593560B9C33A1E0AB7F0384 serial "BFD" )
 )
@@ -522,24 +511,28 @@ game (
 game (
 	name "Clu Clu Land (Japan) (En) (Disk Writer)"
 	region "Japan"
+	language "English"
 	serial "CLD"
 	rom ( name "Clu Clu Land (Japan) (En) (Disk Writer).fds" size 65500 crc 85E771B9 md5 A1802300B60961F7670F60ACEBC88842 sha1 DC1B3E6C0DB8D1AD94C619C310F47A28B7ADF884 serial "CLD" )
 )
 game (
 	name "Clu Clu Land (Japan) (En) (Disk Writer)"
 	region "Japan"
+	language "English"
 	serial "CLD"
 	rom ( name "Clu Clu Land (Japan) (En) (Disk Writer).qd" size 65536 crc 26229052 md5 B0D50BA037DCD55E7E0AB8DC067549E1 sha1 B03EB00ED01DD422024F980339E836D77674B132 serial "CLD" )
 )
 game (
 	name "Clu Clu Land (Japan) (En) (GameCube, Virtual Console)"
 	region "Japan"
+	language "English"
 	serial "CLD"
 	rom ( name "Clu Clu Land (Japan) (En) (GameCube, Virtual Console).fds" size 65500 crc 406EDD8D md5 78FA67C8F40D951082178F334FD6DC28 sha1 B7A73DF77DA83D60B6A64918FCACBABBC0DA72F1 serial "CLD" )
 )
 game (
 	name "Clu Clu Land (Japan) (En) (GameCube, Virtual Console)"
 	region "Japan"
+	language "English"
 	serial "CLD"
 	rom ( name "Clu Clu Land (Japan) (En) (GameCube, Virtual Console).qd" size 65536 crc 1FFC2364 md5 44D401F92E1DA528CA4A9D7083ACC9D2 sha1 E405AC41688F8804B8673E60C20AA1C522EF5D1C serial "CLD" )
 )
@@ -608,14 +601,6 @@ game (
 	region "Japan"
 	serial "DZN"
 	rom ( name "Dead Zone (Japan).qd" size 131072 crc B24739C5 md5 23A44097C1EC23F97414086CB0710B14 sha1 15D6BF22E7CF13EDA605804F045F1485B9C2CC49 serial "DZN" )
-)
-game (
-	name "Dead Zone (Japan) (Beta)"
-	releaseyear "1986"
-	releasemonth "10"
-	releaseday "06"
-	region "Japan"
-	rom ( name "Dead Zone (Japan) (Beta) (1986-10-06).fds" size 131000 crc 9B91F0F8 md5 7AA5000BF8F7D830AE0739C36A047D72 sha1 127329162D1E55D5273ACE359F3DE9F28AF18A92 )
 )
 game (
 	name "Dig Dug (Japan) (Disk Writer)"
@@ -780,15 +765,6 @@ game (
 	rom ( name "Druid - Kyoufu no Tobira (Japan).qd" size 131072 crc AA32272D md5 BC660BE6FF07883E33D430F75AA82D52 sha1 AC28C2F63F9F55CC6AB8C79144ED3C6BCEA0A96F serial "DRD" )
 )
 game (
-	name "Druid - Kyoufu no Tobira (Japan) (Beta)"
-	releaseyear "1987"
-	releasemonth "12"
-	releaseday "24"
-	region "Japan"
-	serial "DRD"
-	rom ( name "Druid - Kyoufu no Tobira (Japan) (Beta) (1987-12-24).fds" size 131000 crc 47FF9438 md5 33610C9C63A9F8624F015F147CB55BC4 sha1 26C60D7181D4B107CE6FD33FC74607423B0511EF serial "DRD" )
-)
-game (
 	name "Egger Land (Japan)"
 	region "Japan"
 	serial "EGL"
@@ -811,14 +787,6 @@ game (
 	region "Japan"
 	serial "EGL"
 	rom ( name "Egger Land (Japan) (Rev 1) (Possible Proto).qd" size 131072 crc 4668711F md5 20D2EFFC483B1CDAE2C64514CA9CF6CE sha1 5C4AD960A5B4F8B45499E0BFD64B11DCF1F3FCDC serial "EGL" )
-)
-game (
-	name "Egger Land - Souzou e no Tabidachi (Japan) (Beta)"
-	releaseyear "1987"
-	releasemonth "11"
-	releaseday "11"
-	region "Japan"
-	rom ( name "Egger Land - Souzou e no Tabidachi (Japan) (Beta) (1987-11-11).fds" size 131000 crc 5C50B9FC md5 386E47174B9192F78ED6F911C7CF1A99 sha1 260F824C95772BBE4CB60702AD53A71CF4E11D3A )
 )
 game (
 	name "Egger Land - Souzou e no Tabidachi (Japan) (Disk Writer)"
@@ -1243,18 +1211,6 @@ game (
 	region "Japan"
 	serial "TC3"
 	rom ( name "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan) (3DS Virtual Console).qd" size 131072 crc 5B3FB56D md5 36D399B4CA890B05334A04CAEF7CF10D sha1 2F6FC2CCEB88ECDDD03E0FB2D0ECF70AC7156AD4 serial "TC3" )
-)
-game (
-	name "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan) (Beta)"
-	region "Japan"
-	serial "TC3"
-	rom ( name "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan) (Beta).fds" size 131000 crc E233B15A md5 AF5FC1434B50E6775280E27859B7F108 sha1 CBAA3A70B77E6A33A36BC3E6DEDB07F6EDF1D001 serial "TC3" )
-)
-game (
-	name "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan) (Beta)"
-	region "Japan"
-	serial "TC3"
-	rom ( name "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan) (Beta).qd" size 131072 crc F96BBAE0 md5 F3F6AA959D9FA55EA6CBE8FF53E6B3B4 sha1 8B7BD01F078BAD59A10B3FA8669BE8C1096B965C serial "TC3" )
 )
 game (
 	name "Famicom Tantei Club Part II - Ushiro ni Tatsu Shoujo - Zenpen (Japan) (Wii Virtual Console)"
@@ -1745,15 +1701,6 @@ game (
 	rom ( name "Gyruss (Japan).qd" size 131072 crc 023BA98F md5 C977FB1F313F7B8FAE8021D36AA71DB2 sha1 300859436AA9F2D1D87553FAB214932851466969 serial "GRS" )
 )
 game (
-	name "Gyruss (Japan) (Beta)"
-	releaseyear "1988"
-	releasemonth "10"
-	releaseday "03"
-	region "Japan"
-	serial "GRS"
-	rom ( name "Gyruss (Japan) (Beta) (1988-10-03).fds" size 131000 crc 73B64FFE md5 7E5EDA201492D64229F0969D9512B241 sha1 283A4AAA3445B959DB14E1CFA20E4F086C50C3D9 serial "GRS" )
-)
-game (
 	name "Halley Wars (Japan)"
 	region "Japan"
 	serial "HAL"
@@ -1857,12 +1804,14 @@ game (
 game (
 	name "Ice Climber (Japan) (En) (Disk Writer)"
 	region "Japan"
+	language "English"
 	serial "ICD"
 	rom ( name "Ice Climber (Japan) (En) (Disk Writer).fds" size 65500 crc 036A80DD md5 6110C726EE6BB2768CAA35DD77D1F025 sha1 7A599BE966E9918F826AAC5E13473E822F34B89C serial "ICD" )
 )
 game (
 	name "Ice Climber (Japan) (En) (Disk Writer)"
 	region "Japan"
+	language "English"
 	serial "ICD"
 	rom ( name "Ice Climber (Japan) (En) (Disk Writer).qd" size 65536 crc 897A6128 md5 C64DC4111D630FA84EB92C42FFC6226D sha1 E3C50AF9172023B3D6D7C14C64B70123D5E33FC3 serial "ICD" )
 )
@@ -2217,14 +2166,6 @@ game (
 	region "Japan"
 	serial "TNI"
 	rom ( name "Konamic Tennis (Japan).qd" size 131072 crc DB44B090 md5 340E222F562F11620FE199B3C812D5CA sha1 40C71AAF4A08EF86D6F0F327504592CB4AE52A8D serial "TNI" )
-)
-game (
-	name "Konamic Tennis (Japan) (Beta)"
-	releaseyear "1986"
-	releasemonth "10"
-	releaseday "22"
-	region "Japan"
-	rom ( name "Konamic Tennis (Japan) (Beta) (1986-10-22).fds" size 131000 crc 694F064C md5 CC32B4C91579A4E69A1EC5E6EF04363C sha1 62FAA6D7500A0B4CB241DDBA76854D901756B43D )
 )
 game (
 	name "Koneko Monogatari - The Adventures of Chatran (Japan)"
@@ -2614,10 +2555,12 @@ game (
 )
 game (
 	name "NESert Golfing (World)"
+	region "World"
 	rom ( name "NESert Golfing (World) (Aftermarket) (Unl).fds" size 65500 crc 912CD8F8 md5 5FE8D15C7279B077BA7847BAA7E95A30 sha1 2BCF3D9836E390D28371823F4CBCBCA09CDB7677 )
 )
 game (
 	name "NESert Golfing (World) (v1.1)"
+	region "World"
 	rom ( name "NESert Golfing (World) (v1.1) (Aftermarket) (Unl).fds" size 65500 crc E9E99977 md5 C3AF62F622AA9C46D30FDF84EDF93DE6 sha1 D84CC8A87A9F078318385632FE91F8B0D36ADD19 )
 )
 game (
@@ -2694,11 +2637,15 @@ game (
 )
 game (
 	name "Nazo no Murasamejou (World) (Ja) (3DS Virtual Console)"
+	region "World"
+	language "Japanese"
 	serial "NMJ"
 	rom ( name "Nazo no Murasamejou (World) (Ja) (3DS Virtual Console).fds" size 131000 crc 1DF004F6 md5 79CD5B28438F0C1857C1029820B768BA sha1 C650D0BEF18014426AC0BDDD80659FEAEDD5C4E6 serial "NMJ" )
 )
 game (
 	name "Nazo no Murasamejou (World) (Ja) (3DS Virtual Console)"
+	region "World"
+	language "Japanese"
 	serial "NMJ"
 	rom ( name "Nazo no Murasamejou (World) (Ja) (3DS Virtual Console).qd" size 131072 crc D03CD1FC md5 1179661B9E4EA10E4068E23999DF3288 sha1 59ECBE786316CA5034D20AB4DE4836B1DEC4751E serial "NMJ" )
 )
@@ -2847,14 +2794,6 @@ game (
 	rom ( name "Otocky (Japan).qd" size 131072 crc 8D5E59C1 md5 5CEACA21D27D9829B1A15B9EDB482202 sha1 26A45BFA4F9654D07A7A97096E1782831FA7D24A serial "OTO" )
 )
 game (
-	name "Otocky (Japan) (Beta)"
-	releaseyear "1986"
-	releasemonth "04"
-	releaseday "15"
-	region "Japan"
-	rom ( name "Otocky (Japan) (Beta) (1986-04-15).fds" size 131000 crc 0CF97F84 md5 9D4BBB24E4CCF065F76D8AD0B999D3CE sha1 2A20B122A720C12364EB3789492AE6F619981D97 )
-)
-game (
 	name "Pac-Man (Japan) (Disk Writer)"
 	region "Japan"
 	serial "PAC"
@@ -2929,12 +2868,14 @@ game (
 game (
 	name "Pro Wres (Japan) (En)"
 	region "Japan"
+	language "English"
 	serial "PRO"
 	rom ( name "Pro Wres (Japan) (En).fds" size 65500 crc D6CE8AC6 md5 4123185940971B3B5F3BBD00CBE1FDF7 sha1 1CE6B58EC4EE95856012478687B6038279772B42 serial "PRO" )
 )
 game (
 	name "Pro Wres (Japan) (En)"
 	region "Japan"
+	language "English"
 	serial "PRO"
 	rom ( name "Pro Wres (Japan) (En).qd" size 65536 crc FA073482 md5 D3B48F6D6A07B9BD65CB9CEDF056D242 sha1 DA6C4FCF8DD93F285FEF40F6A3A67188B3A8363F serial "PRO" )
 )
@@ -3031,6 +2972,11 @@ game (
 	region "Japan"
 	serial "RLC"
 	rom ( name "Relics - Ankoku Yousai (Japan).qd" size 131072 crc DAE93DAB md5 63A39AB17930E4F07037FCC5FC2BAA2D sha1 0D0879EBC6A944F0FA9F230CEA89D1F6C94C37ED serial "RLC" )
+)
+game (
+	name "Relics - Ankoku Yousai (Japan) (Project EGG)"
+	region "Japan"
+	rom ( name "Relics - Ankoku Yousai (Japan) (Project EGG).fds" size 131000 crc 30B4FA8B md5 8026BB1081322B1A76432DB417BE00CD sha1 EB508FEAB933A563A98223E1591292F180A8FCE2 )
 )
 game (
 	name "Replicart (Japan)"
@@ -3276,12 +3222,14 @@ game (
 game (
 	name "Soccer (Japan) (En)"
 	region "Japan"
+	language "English"
 	serial "SCC"
 	rom ( name "Soccer (Japan) (En).fds" size 65500 crc 638B6903 md5 2BE4505173DF2936B7992030EC4A38E5 sha1 CCA20A3A0FEC86B9295D61AEF093741F3E248839 serial "SCC" )
 )
 game (
 	name "Soccer (Japan) (En)"
 	region "Japan"
+	language "English"
 	serial "SCC"
 	rom ( name "Soccer (Japan) (En).qd" size 65536 crc 325F38E3 md5 D04BC38FB45CAAE440069E09CA971046 sha1 F9D4D060CC274296FD22E8AC446333179F0AD733 serial "SCC" )
 )
@@ -3438,57 +3386,67 @@ game (
 game (
 	name "Super Mario Bros. (Japan) (En)"
 	region "Japan"
+	language "English"
 	serial "SMA"
 	rom ( name "Super Mario Bros. (Japan) (En).fds" size 65500 crc E0890CF2 md5 293303FE565DE2333BC1E4115D38FA3F sha1 383AD8E3890A95DE9595F0A6087648F51177DA13 serial "SMA" )
 )
 game (
 	name "Super Mario Bros. (Japan) (En)"
 	region "Japan"
+	language "English"
 	serial "SMA"
 	rom ( name "Super Mario Bros. (Japan) (En).qd" size 65536 crc 39F4FA48 md5 1FA8712598DA89C7647BC91AAB023D98 sha1 6E3C157A3997462CAC006D353D5D267895B11E3E serial "SMA" )
 )
 game (
 	name "Super Mario Bros. 2 (Japan) (En)"
 	region "Japan"
+	language "English"
 	serial "SMB"
 	rom ( name "Super Mario Bros. 2 (Japan) (En).fds" size 65500 crc F04CD4CD md5 7F38210A8A2BEFB8D347523B4FF6AE7C sha1 20E50128742162EE47561DB9E82B2836399C880C serial "SMB" )
 )
 game (
 	name "Super Mario Bros. 2 (Japan) (En)"
 	region "Japan"
+	language "English"
 	serial "SMB"
 	rom ( name "Super Mario Bros. 2 (Japan) (En).qd" size 65536 crc D3A162B3 md5 3ACAB52C23FA0D3F59C4C94525A9AD9D sha1 ACBC81489250E8406CC59FD31B23852981690E7F serial "SMB" )
 )
 game (
 	name "Super Mario Bros. 2 (Japan) (En) (DV 2)"
 	region "Japan"
+	language "English"
 	serial "SMB"
 	rom ( name "Super Mario Bros. 2 (Japan) (En) (DV 2).fds" size 65500 crc 5C419EE8 md5 F62909AD7125ED94EF0FC1D44164A518 sha1 08927227B6FF67F42E759505D176CD924931BD14 serial "SMB" )
 )
 game (
 	name "Super Mario Bros. 2 (Japan) (En) (DV 2)"
 	region "Japan"
+	language "English"
 	serial "SMB"
 	rom ( name "Super Mario Bros. 2 (Japan) (En) (DV 2).qd" size 65536 crc B243E077 md5 BBB6F029224C60100A8F9B9E00309800 sha1 9E730E40FA3178DB96201004A9D85841EB8E2C74 serial "SMB" )
 )
 game (
 	name "Super Mario Bros. 2 (Japan) (En) (Game & Watch - Super Mario Bros.)"
 	region "Japan"
+	language "English"
 	serial "SMB"
 	rom ( name "Super Mario Bros. 2 (Japan) (En) (Game & Watch - Super Mario Bros.).fds" size 65500 crc 42B63CA5 md5 2A322BD3832945CF8D5F71644A9E2135 sha1 CB9FB99B7731ED05B81D4B6BAE06E0FBF8D21FA8 serial "SMB" )
 )
 game (
 	name "Super Mario Bros. 2 (Japan) (En) (Game & Watch - Super Mario Bros.)"
 	region "Japan"
-	rom ( name "Super Mario Bros. 2 (Japan) (En) (Game & Watch - Super Mario Bros.).qd" size 57344 crc 88675F5C md5 652B3C9E31328DB7C637037E39AA1CDB sha1 426287581F2E1E1B9F24A42AFE60796587234B4E )
+	language "English"
+	rom ( name "Super Mario Bros. 2 (Japan) (En) (Game & Watch - Super Mario Bros.).qd" size 65536 crc 32E837E8 md5 C0A3FB7B00E3A079D84BE3B97B47437D sha1 4A7173E9C4ED795E8AAAED3803C4C714954E1D0A )
 )
 game (
 	name "Super Mario Bros. 2 (World) (GameCube, Wii and Wii U Virtual Console)"
+	region "World"
 	serial "SMB"
 	rom ( name "Super Mario Bros. 2 (World) (GameCube, Wii and Wii U Virtual Console).fds" size 65500 crc 5D08DD11 md5 B210C0F117D46819CC81720FF521D762 sha1 B2DBC55EFCAE77ABAD6207B802C0A76D7A47ED0D serial "SMB" )
 )
 game (
 	name "Super Mario Bros. 2 (World) (GameCube, Wii and Wii U Virtual Console)"
+	region "World"
 	serial "SMB"
 	rom ( name "Super Mario Bros. 2 (World) (GameCube, Wii and Wii U Virtual Console).qd" size 65536 crc 378CB78C md5 11DDFC008E43FAED668D60255B0C33CE sha1 B47163160ED6925A95C3CC3DA0A5171F908D99EA serial "SMB" )
 )
@@ -3520,14 +3478,6 @@ game (
 	region "Japan"
 	serial "SHO"
 	rom ( name "Tanigawa Kouji no Shougi Shinan II - Meijin e no Michi (Japan).qd" size 131072 crc 2B4E07BD md5 FCD1D24F726FA7F12683CEFC53D05E04 sha1 127CBEEFFD908444A857E0E5015C481ABC168D10 serial "SHO" )
-)
-game (
-	name "Tanigawa Kouji no Shougi Shinan II - Meijin e no Michi (Japan) (Beta)"
-	releaseyear "1987"
-	releasemonth "11"
-	releaseday "13"
-	region "Japan"
-	rom ( name "Tanigawa Kouji no Shougi Shinan II - Meijin e no Michi (Japan) (Beta) (1987-11-13).fds" size 131000 crc FC14D862 md5 7F3F4A66AE195BADF5A1D81659CC8D70 sha1 4EFA88A859A0E60CB53C4D722A090ABE6247562C )
 )
 game (
 	name "Tanigawa Kouji no Shougi Shinan II - Meijin e no Michi - Shinban Tsumeshougi - Tsugi no Itte (Japan) (Disk Writer)"
@@ -3758,12 +3708,14 @@ game (
 game (
 	name "TwinBee (Japan) (En) (Disk Writer)"
 	region "Japan"
+	language "English"
 	serial "TWN"
 	rom ( name "TwinBee (Japan) (En) (Disk Writer).fds" size 65500 crc 4A5480E1 md5 087BC15B6C352F7B270B6ACE0FEECC2C sha1 96A8147AB43E4460D2E9B4893EB2902D23EDADF0 serial "TWN" )
 )
 game (
 	name "TwinBee (Japan) (En) (Disk Writer)"
 	region "Japan"
+	language "English"
 	serial "TWN"
 	rom ( name "TwinBee (Japan) (En) (Disk Writer).qd" size 65536 crc 98CFB5D5 md5 A92AD91DBD076520EF362D37A2B4B48B sha1 77C98383DED5A8196D781EEA5DE8669042827AA4 serial "TWN" )
 )
@@ -3842,24 +3794,28 @@ game (
 game (
 	name "Vs. Excitebike (Japan) (En)"
 	region "Japan"
+	language "English"
 	serial "EBD"
 	rom ( name "Vs. Excitebike (Japan) (En).fds" size 131000 crc FEBE1841 md5 8681DD0370E520D52274EBD5DD7EAC24 sha1 010F6DC860B0BAE80E55C199B3206E95EC14E31F serial "EBD" )
 )
 game (
 	name "Vs. Excitebike (Japan) (En)"
 	region "Japan"
+	language "English"
 	serial "EBD"
 	rom ( name "Vs. Excitebike (Japan) (En).qd" size 131072 crc 4E696A3E md5 D247370ADAAEF1DE945A1A0B780D1EF0 sha1 8D1F0B075BAAB83B6B0E836C7B8E328A06BC395B serial "EBD" )
 )
 game (
 	name "Vs. Excitebike (Japan, USA) (En) (Virtual Console)"
-	region "Japan"
+	region "Japan / USA"
+	language "English"
 	serial "EBD"
 	rom ( name "Vs. Excitebike (Japan, USA) (En) (Virtual Console).fds" size 131000 crc A1A824BF md5 D07F5F79E9FD1CCDD219637EE630AEE6 sha1 080E960BC9C11DD0DA378776EA776B456348BC6A serial "EBD" )
 )
 game (
 	name "Vs. Excitebike (Japan, USA) (En) (Virtual Console)"
-	region "Japan"
+	region "Japan / USA"
+	language "English"
 	serial "EBD"
 	rom ( name "Vs. Excitebike (Japan, USA) (En) (Virtual Console).qd" size 131072 crc AA7D77B3 md5 6B23F38B8211E82CF5F9BC36B1FF3E7B sha1 C1975613787957CB4515061E7167091D0FCD69B6 serial "EBD" )
 )
@@ -4013,6 +3969,11 @@ game (
 	rom ( name "Zanac (AI) (Japan).qd" size 65536 crc B141E325 md5 E121E2E846E78D47899508C4EB92B248 sha1 3F1D61ECDC68B0A7FB2970DF892E2A22D4E24B16 serial "ZAN" )
 )
 game (
+	name "Zanac (AI) (Japan) (Project EGG)"
+	region "Japan"
+	rom ( name "Zanac (AI) (Japan) (Project EGG).fds" size 65516 crc 349B244B md5 B152912CCD919322FA577470AC1F84F8 sha1 FBDB20149C17EAEA37650FEE8246B5334E59D730 )
+)
+game (
 	name "Zatsugaku Olympic Quiz - Watanabe Wataru Hen (Japan)"
 	region "Japan"
 	serial "PHOE"
@@ -4035,14 +3996,6 @@ game (
 	region "Japan"
 	serial "ZEL"
 	rom ( name "Zelda no Densetsu - The Hyrule Fantasy (Japan).qd" size 131072 crc C67710FD md5 BAF4B45B507CC30AEC1B517F702F5E54 sha1 44017298B58EADDAA7CB1C64406C6839B79F07F3 serial "ZEL" )
-)
-game (
-	name "Zelda no Densetsu - The Hyrule Fantasy (Japan) (Beta)"
-	releaseyear "1985"
-	releasemonth "12"
-	releaseday "28"
-	region "Japan"
-	rom ( name "Zelda no Densetsu - The Hyrule Fantasy (Japan) (Beta) (1985-12-28).fds" size 131000 crc 2F222391 md5 D295F0282B1A8718A189AF3D2CF3DC8F sha1 2C3FF158C3716ABB66677D149B3E1D23993C1BFE )
 )
 game (
 	name "Zelda no Densetsu - The Hyrule Fantasy (Japan) (Collector's Edition)"

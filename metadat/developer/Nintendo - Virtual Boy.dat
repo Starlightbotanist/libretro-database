@@ -77,13 +77,13 @@ game (
 
 game (
 	comment "Hyper Fighting (World) (Beta) (Aftermarket) (Homebrew)"
-	developer "M.K., Mr. Anon"
+	developer "M.K. / Mr. Anon"
 	rom ( crc 4450EDE0 )
 )
 
 game (
 	comment "Hyper Fighting (World) (Aftermarket) (Homebrew)"
-	developer "M.K., Mr. Anon"
+	developer "M.K. / Mr. Anon"
 	rom ( crc 4450EDE0 )
 )
 
@@ -245,7 +245,7 @@ game (
 
 game (
 	comment "Tron VB (World) (Demo) (Aftermarket) (Homebrew)"
-	developer "Alberto "
+	developer "Alberto"
 	rom ( crc 33C3E3A7 )
 )
 
